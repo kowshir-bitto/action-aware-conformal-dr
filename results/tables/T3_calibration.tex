@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\caption{Calibration before and after temperature scaling.}
+\label{tab:T3_calibration}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{llllll}
+\toprule
+Model & Stage & T & ECE & NLL & Brier \\
+\midrule
+ResNet-50 & Before TS & 1.000 & 0.056 & 0.464 & 0.214 \\
+ResNet-50 & After TS & 1.188 & 0.046 & 0.449 & 0.213 \\
+EfficientNet-B3 & Before TS & 1.000 & 0.045 & 0.528 & 0.208 \\
+EfficientNet-B3 & After TS & 1.200 & 0.052 & 0.536 & 0.211 \\
+ConvNeXt-T & Before TS & 1.000 & 0.050 & 0.476 & 0.211 \\
+ConvNeXt-T & After TS & 1.350 & 0.038 & 0.448 & 0.210 \\
+Swin-T & Before TS & 1.000 & 0.068 & 0.399 & 0.204 \\
+Swin-T & After TS & 1.392 & 0.046 & 0.386 & 0.200 \\
+\bottomrule
+\end{tabular}}
+\end{table}

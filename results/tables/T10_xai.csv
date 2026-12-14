@@ -1,0 +1,5 @@
+Analysis,Statistic,p,n
+Spearman ρ (CAM entropy vs set size),-0.21528530287518183,0.0014571553794311574,216
+Mann–Whitney U (entropy: automatic vs specialist review),6619.0,0.0063659010104323765,216
+"Median entropy, automatic",0.9575026434984197,,137
+"Median entropy, specialist review",0.9512866606764983,,79

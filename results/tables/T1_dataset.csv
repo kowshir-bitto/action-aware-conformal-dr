@@ -1,0 +1,8 @@
+Grade,Original classes,Action,Train,Validation,Held-out pool,Total
+No DR,No DR signs,Routine rescreen,426,71,214,711
+Mild–Moderate NPDR,Mild + Moderate NPDR,Routine rescreen,69,12,35,116
+Severe NPDR,Severe NPDR,Non-urgent referral,126,21,63,210
+Very Severe NPDR,Very Severe NPDR,Non-urgent referral,83,14,42,139
+PDR,PDR,Urgent referral,70,11,35,116
+Advanced PDR,Advanced PDR,Urgent referral,87,15,43,145
+Total,,,861,144,432,1437

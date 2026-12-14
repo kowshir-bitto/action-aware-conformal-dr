@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering
+\caption{Any-DR detection (No DR vs any DR); DeLong test against ResNet-50.}
+\label{tab:T4_referable}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{lllll}
+\toprule
+Model & Sensitivity & Specificity & AUC & DeLong p (vs best) \\
+\midrule
+ResNet-50 & 0.972 & 0.967 & 0.990 & -- \\
+EfficientNet-B3 & 0.954 & 0.967 & 0.984 & 0.428 \\
+ConvNeXt-T & 0.972 & 0.953 & 0.989 & 0.549 \\
+Swin-T & 0.972 & 0.953 & 0.991 & 0.670 \\
+\bottomrule
+\end{tabular}}
+\end{table}

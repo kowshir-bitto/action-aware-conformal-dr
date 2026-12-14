@@ -1,0 +1,26 @@
+# Heavy files: never commit
+# cached 512x512 images (~340 MB, rebuilt by data.py)
+cache_512/
+# model checkpoints (*.pt, ~350 MB), logits, logs
+outputs/
+*.pt
+*.pth
+*.npz
+*.zip
+
+# Python
+__pycache__/
+*.pyc
+
+# LaTeX build files (paper/main.pdf is kept)
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.bbl
+paper/*.blg
+paper/*.toc
+paper/*.synctex.gz
+paper/*.fls
+paper/*.fdb_latexmk
+
+# results/ and paper/ are tracked on purpose

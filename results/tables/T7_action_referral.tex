@@ -1,0 +1,26 @@
+\begin{table}[t]
+\centering
+\caption{Action-aware referral. Auto = set implies one clinical action; UB = upper-bound (safety-first) policy.}
+\label{tab:T7_action_referral}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{llllllllll}
+\toprule
+α & Method & Action cov. & Grade-level auto & Action-level auto & Auto accuracy & Specialist review & Missed urgent & UB under-triage & UB over-triage \\
+\midrule
+0.050 & LAC & 0.985 & 0.578 & 0.716 & 0.985 & 0.284 & 0.008 & 0.007 & 0.193 \\
+0.050 & APS & 0.994 & 0.469 & 0.603 & 0.993 & 0.397 & 0.000 & 0.003 & 0.284 \\
+0.050 & RAPS & 0.994 & 0.157 & 0.489 & 0.996 & 0.511 & 0.000 & 0.003 & 0.349 \\
+0.050 & Ordinal-APS & 0.988 & 0.464 & 0.616 & 0.993 & 0.384 & 0.000 & 0.005 & 0.269 \\
+0.050 & Mondrian-LAC & 0.998 & 0.000 & 0.000 & -- & 1.000 & 0.000 & 0.000 & 0.817 \\
+0.050 & Grade-Ordinal & 1.000 & 0.000 & 0.000 & -- & 1.000 & 0.000 & 0.000 & 0.817 \\
+0.050 & Action-Ordinal (ours) & 0.992 & 0.278 & 0.359 & 0.994 & 0.641 & 0.000 & 0.001 & 0.510 \\
+0.100 & LAC & 0.955 & 0.838 & 0.916 & 0.954 & 0.084 & 0.059 & 0.024 & 0.070 \\
+0.100 & APS & 0.982 & 0.656 & 0.760 & 0.982 & 0.240 & 0.009 & 0.007 & 0.164 \\
+0.100 & RAPS & 0.975 & 0.700 & 0.818 & 0.978 & 0.182 & 0.016 & 0.010 & 0.124 \\
+0.100 & Ordinal-APS & 0.977 & 0.654 & 0.763 & 0.982 & 0.237 & 0.012 & 0.010 & 0.160 \\
+0.100 & Mondrian-LAC & 0.990 & 0.386 & 0.528 & 0.991 & 0.472 & 0.000 & 0.002 & 0.386 \\
+0.100 & Grade-Ordinal & 0.992 & 0.356 & 0.538 & 0.992 & 0.462 & 0.001 & 0.004 & 0.341 \\
+0.100 & Action-Ordinal (ours) & 0.980 & 0.577 & 0.675 & 0.986 & 0.325 & 0.003 & 0.007 & 0.245 \\
+\bottomrule
+\end{tabular}}
+\end{table}
