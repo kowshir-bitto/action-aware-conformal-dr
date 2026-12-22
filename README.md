@@ -61,17 +61,6 @@ Valid names are `resnet50`, `efficientnet_b3`, `convnext_tiny` and `swin_t`. `ev
 - Figures: `results/figures/` (`.png` and `.pdf`)
 - Tables: `results/tables/` (`.csv` and `.tex`)
 
-## 5. Paper
-
-The paper is `paper/main.tex` (tables are inside it) with its figures in `paper/figures/`.
-Compile with TeX Live, or upload the whole `paper/` folder to Overleaf:
-
-```bash
-cd paper
-pdflatex main.tex
-pdflatex main.tex
-```
-
 After re-running the code, copy the new figures into the paper and update the numbers in
 `main.tex` from `results/tables/*.csv`:
 
